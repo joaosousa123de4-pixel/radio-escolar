@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rádio Escolar - Pedidos Musicais</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        .bg-wave {
+            background-image: url('https://i.etsystatic.com/5877854/r/il/842306/4743860934/il_1140xN.4743860934_l6ix.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+        .music-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-indigo-600 text-white shadow-lg">
+        <div class="container mx-auto px-6 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4">
+                    <i data-feather="radio" class="w-8 h-8"></i>
+                    <span class="font-semibold text-xl">Rádio Escolar</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="hover:text-indigo-200">Início</a>
+                    <a href="#pedidos" class="hover:text-indigo-200">Pedidos</a>
+                    <a href="#sobre" class="hover:text-indigo-200">Sobre</a>
+                    <a href="#contato" class="hover:text-indigo-200">Contato</a>
+                </div>
+                <button class="md:hidden focus:outline-none">
+                    <i data-feather="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-wave py-20 text-white">
+        <div class="container mx-auto px-6 text-center" data-aos="fade-up">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6">Faça seu pedido musical!</h1>
+            <p class="text-xl md:text-2xl mb-8">Envie suas músicas favoritas para tocar na nossa rádio escolar</p>
+            <a href="#formulario" class="bg-white text-indigo-600 font-bold py-3 px-8 rounded-full hover:bg-indigo-100 transition duration-300 inline-block">
+                Pedir Agora
+            </a>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800" data-aos="fade-up">Como Funciona</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-6 rounded-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="bg-indigo-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="music" class="text-indigo-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Escolha a música</h3>
+                    <p class="text-gray-600">Pense na música que você quer ouvir na rádio da escola.</p>
+                </div>
+                <div class="text-center p-6 rounded-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="bg-indigo-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="edit" class="text-indigo-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Preencha o formulário</h3>
+                    <p class="text-gray-600">Informe os detalhes da música e seu nome.</p>
+                </div>
+                <div class="text-center p-6 rounded-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="bg-indigo-100 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4">
+                        <i data-feather="send" class="text-indigo-600 w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2 text-gray-800">Envie o pedido</h3>
+                    <p class="text-gray-600">Nossa equipe vai avaliar e tocar sua música em breve!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Request Form -->
+    <section id="formulario" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="max-w-2xl mx-auto bg-white rounded-xl shadow-md overflow-hidden p-8" data-aos="fade-up">
+                <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">Formulário de Pedido</h2>
+                <form action="https://formspree.io/f/mblanbao" method="POST" class="space-y-6">
+
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">Seu Nome</label>
+                        <input type="text" id="name" name="name" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                    </div>
+                    <div>
+                        <label for="turma" class="block text-sm font-medium text-gray-700">Turma/Ano</label>
+                        <input type="text" id="turma" name="turma" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                    </div>
+                    <div>
+                        <label for="song" class="block text-sm font-medium text-gray-700">Nome da Música</label>
+                        <input type="text" id="song" name="song" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                    </div>
+                    <div>
+                        <label for="artist" class="block text-sm font-medium text-gray-700">Artista/Banda</label>
+                        <input type="text" id="artist" name="artist" required class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700">Mensagem (opcional)</label>
+                        <textarea id="message" name="message" rows="3" class="mt-1 block w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+                    </div>
+                    <div class="text-xs text-gray-500 mb-4">
+                        * Pedidos com formulário mal preenchido ou inadequado não serão reproduzidos.
+                    </div>
+                    <div>
+                        <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                            Enviar Pedido
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- About Section -->
+    <section id="sobre" class="py-16 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0" data-aos="fade-right">
+                    <img src="https://images.unsplash.com/photo-1648212173388-c2d27c72ad71?q=80&w=1131&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Rádio Escola" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2 md:pl-12" data-aos="fade-left">
+                    <h2 class="text-3xl font-bold mb-6 text-gray-800">Sobre a Rádio Escola</h2>
+                    <p class="text-gray-600 mb-4">A Rádio Escola é um projeto desenvolvido pelos alunos para entreter e informar toda a comunidade escolar durante os intervalos e eventos especiais.</p>
+                    <p class="text-gray-600 mb-4">Nossa programação inclui músicas, notícias da escola, entrevistas e muito mais.</p>
+                    <p class="text-gray-600">Todos os alunos podem participar enviando pedidos musicais ou ideias para a programação.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800" data-aos="fade-up">Contato</h2>
+            <div class="max-w-4xl mx-auto grid md:grid-cols-2 gap-8">
+                <div data-aos="fade-right">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Informações</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i data-feather="mail" class="text-indigo-600 w-5 h-5 mt-1 mr-3"></i>
+                            <p class="text-gray-600">radio.escolar.aedah@gmail.com</p>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="map-pin" class="text-indigo-600 w-5 h-5 mt-1 mr-3"></i>
+                            <p class="text-gray-600">Rádio Escolar - Pavilhão da Cantina/Bar</p>
+                        </div>
+                        <div class="flex items-start">
+                            <i data-feather="clock" class="text-indigo-600 w-5 h-5 mt-1 mr-3"></i>
+                            <p class="text-gray-600">Segunda a Sexta: 9h20 às 17h30</p>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <h3 class="text-xl font-semibold mb-4 text-gray-800">Equipe da Rádio</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="bg-indigo-100 p-3 rounded-full mr-3">
+                                <i data-feather="user" class="text-indigo-600 w-6 h-6"></i>
+                            </div>
+                            <p class="text-gray-600">Balazio - Operador</p>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="bg-indigo-100 p-3 rounded-full mr-3">
+                                <i data-feather="user" class="text-indigo-600 w-6 h-6"></i>
+                            </div>
+                            <p class="text-gray-600">Basti - Operador</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="text-center">
+                <div class="flex items-center justify-center">
+                    <i data-feather="radio" class="w-6 h-6 mr-2"></i>
+                    <span class="font-semibold">Rádio Escolar</span>
+                </div>
+                <p class="text-sm text-gray-400 mt-2">Conectando a comunidade escolar através da música</p>
+                <div class="border-t border-gray-700 mt-6 pt-6 text-sm text-gray-400">
+                    <p>© 2025 Rádio Escolar. Todos os direitos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal (hidden by default) -->
+    <div id="successModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
+        <div class="bg-white rounded-lg p-8 max-w-md mx-4">
+            <div class="text-center">
+                <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i data-feather="check" class="text-green-600 w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold text-gray-800 mb-2">Pedido Enviado!</h3>
+                <p class="text-gray-600 mb-6">Sua música foi recebida e será avaliada pela equipe da rádio.</p>
+                <button onclick="closeModal()" class="bg-indigo-600 text-white font-medium py-2 px-6 rounded-md hover:bg-indigo-700 transition duration-300">
+                    Fechar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initialize AOS animation
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+
+        // Initialize Feather Icons
+        feather.replace();
+
+        // Form submission
+
+
+        function closeModal() {
+            document.getElementById('successModal').classList.add('hidden');
+            // Reset form
+            document.querySelector('form').reset();
+        }
+    </script>
+</body>
+</html>
